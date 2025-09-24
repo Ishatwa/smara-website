@@ -1,0 +1,118 @@
+Excellent idea! Here's the updated prompt with the referral system:
+
+---
+
+### **AI Website Builder Prompt for "Smara"**
+
+**Website Goal:** A cool, spiritual site where Gen Z can book quick, affordable Vedic astrology calls. Part of the money goes to charity. Includes referral system for discounts.
+
+**Target Audience:** Indian Gen Z (18-25) who speak fluent Hinglish.
+
+**Vibe:** Modern spiritual, clean, friendly, trustworthy.
+
+**Brand Elements:**
+- **Logo:** Use the attached image as main logo
+- **Tagline:** "The memory of the Stars within you..."
+- **Colors:** Soft saffron (#FF9933), deep purple (#6D28D9), cream (#FFF7ED)
+- **Fonts:** Poppins
+
+---
+
+### **Pages & Content**
+
+**1. Loading Screen:**
+- Your logo image with fade-in
+- Tagline: "The memory of the Stars within you..."
+
+**2. Homepage:**
+```
+[Your Logo]
+"The memory of the Stars within you..."
+
+Headline: Got questions? The stars have answers.
+
+Subtext: Quick AF astro guidance + someone who actually listens. No judge zone.
+
+**Referral Badge:** "Refer friends, get 20% off on all services! 👇"
+[Explore Services]
+```
+
+**3. Services Page:**
+**Title:** "Pick your vibe"
+
+**Quick Astro Call** (₹49 → **₹39 with referral**)
+- 15-min call | Ask 3 questions
+- *"Part of this goes towards feeding stray animals & people in need"*
+- [Book Now]
+
+**Weekly Predictions** (₹199/month → **₹159 with referral**)
+- Personal weekly horoscope on WhatsApp
+- *"Your money helps feed community animals"*
+- [Subscribe]
+
+**Just Talk Session** (₹29 → **₹23 with referral**)
+- Need to vent? Talk it out for 15 mins
+- *"Includes contribution to animal welfare"*
+- [Let's Talk]
+
+**4. Referral Section on Services Page:**
+```
+**Want 20% OFF?** 
+Refer a friend and both get discount on your next session!
+
+How it works:
+1. Share your unique referral link
+2. Friend books their first session
+3. Both get 20% off coupon code! 🎉
+
+[Get Your Referral Link]
+```
+
+**5. Booking Form:**
+**Title:** "Almost there! Share your deets"
+
+**Referral Code Field (Optional):**
+- "Got a referral code? Apply here for 20% off!" [___________]
+
+**Form Fields:**
+- Full Name: [___________]
+- Date of Birth: [Date picker]
+- Birth Time: [Time picker] 
+  **Birth Time Helper:** "Not sure of exact time? Use our **Time Rectification Tool** →"
+  *(Link to: https://astro-app.net/rectification.php?lang=en&appSize=0)*
+- Birth Place: [___________]
+
+**Your 3 Questions:**
+- Question 1: [___________]
+- Question 2: [___________] 
+- Question 3: [___________]
+
+- WhatsApp Number: [___________]
+
+**Checkbox:** ✓ I know this is for guidance, not medical advice
+
+[Proceed to Pay] *(Dynamic pricing: shows ₹49 or ₹39 if referral applied)*
+
+**6. Referral Success Page:**
+- After booking: "Yay! Your booking is confirmed! ✨"
+- **Share the love section:** "Want to help friends AND get discount? Share your referral link:"
+- **Unique referral link displayed**
+- **Share buttons** (WhatsApp, Instagram, Copy Link)
+
+**7. Payment/Confirmation:**
+- Dynamic pricing shows discount if referral applied
+- Success: "Booking confirmed! We'll WhatsApp you within 10 mins!"
+- "P.S. You just helped feed stray animals with your purchase 🐾"
+
+---
+
+### **Referral System Features:**
+- **Referral code field** at booking
+- **Dynamic pricing** that updates when code is applied
+- **Unique referral links** for each user
+- **Shareable links** via WhatsApp/Instagram
+- **20% discount** for both referrer and referee
+
+**Tone:** "Got a code from a friend? Apply it for instant 20% off! 🎉"
+
+This creates a viral growth engine while keeping the spiritual vibe intact! The discount makes it more accessible and encourages sharing.

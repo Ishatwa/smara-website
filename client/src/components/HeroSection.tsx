@@ -39,6 +39,15 @@ export default function HeroSection({ onExploreServices }: HeroSectionProps) {
           </p>
         </div>
 
+        <div className="bg-primary/10 border border-primary/20 rounded-lg p-4 max-w-md mx-auto">
+          <p 
+            className="text-primary font-medium text-center"
+            data-testid="text-referral-badge"
+          >
+            Refer friends, get 20% off on all services! 👇
+          </p>
+        </div>
+
         <Button 
           onClick={onExploreServices}
           size="lg"

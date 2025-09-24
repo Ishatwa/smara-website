@@ -10,8 +10,9 @@ import HeroSection from "@/components/HeroSection";
 import ServicesSection from "@/components/ServicesSection";
 import BookingForm, { BookingFormData } from "@/components/BookingForm";
 import ConfirmationScreen from "@/components/ConfirmationScreen";
+import ReferralShareScreen from "@/components/ReferralShareScreen";
 
-type AppState = "loading" | "home" | "services" | "booking" | "confirmation";
+type AppState = "loading" | "home" | "services" | "booking" | "confirmation" | "referral-share";
 
 function App() {
   const [currentState, setCurrentState] = useState<AppState>("loading");
@@ -19,12 +20,13 @@ function App() {
     type: string;
     title: string;
     price: string;
+    referralPrice: string;
   } | null>(null);
 
   const serviceMap = {
-    "quick-call": { title: "Quick Astro Call", price: "₹49" },
-    "weekly-predictions": { title: "Weekly Predictions", price: "₹199/month" },
-    "talk-session": { title: "Just Talk Session", price: "₹29" }
+    "quick-call": { title: "Quick Astro Call", price: "₹49", referralPrice: "₹39" },
+    "weekly-predictions": { title: "Weekly Predictions", price: "₹199/month", referralPrice: "₹159/month" },
+    "talk-session": { title: "Just Talk Session", price: "₹29", referralPrice: "₹23" }
   };
 
   const handleLoadingComplete = () => {
@@ -41,7 +43,8 @@ function App() {
       setSelectedService({
         type: serviceType,
         title: service.title,
-        price: service.price
+        price: service.price,
+        referralPrice: service.referralPrice
       });
       setCurrentState("booking");
     }
@@ -54,6 +57,16 @@ function App() {
   const handleFormSubmit = (formData: BookingFormData) => {
     console.log('Booking submitted:', formData, selectedService);
     // TODO: Add real payment processing here
+    setCurrentState("referral-share");
+  };
+
+  const handleGetReferralLink = () => {
+    console.log('Generate referral link clicked');
+    // TODO: Implement referral link generation
+    alert('Referral link generation coming soon! 🚀');
+  };
+
+  const handleReferralShareContinue = () => {
     setCurrentState("confirmation");
   };
 
@@ -69,16 +82,19 @@ function App() {
       case "home":
         return <HeroSection onExploreServices={handleExploreServices} />;
       case "services":
-        return <ServicesSection onBookService={handleBookService} />;
+        return <ServicesSection onBookService={handleBookService} onGetReferralLink={handleGetReferralLink} />;
       case "booking":
         return selectedService ? (
           <BookingForm
             serviceType={selectedService.title}
             price={selectedService.price}
+            referralPrice={selectedService.referralPrice}
             onSubmit={handleFormSubmit}
             onBack={handleBackToServices}
           />
         ) : null;
+      case "referral-share":
+        return <ReferralShareScreen onContinue={handleReferralShareContinue} />;
       case "confirmation":
         return <ConfirmationScreen onHome={handleBackToHome} />;
       default:

@@ -1,14 +1,17 @@
 import ServiceCard from "./ServiceCard";
+import ReferralSection from "./ReferralSection";
 
 interface ServicesSectionProps {
   onBookService: (serviceType: string) => void;
+  onGetReferralLink: () => void;
 }
 
-export default function ServicesSection({ onBookService }: ServicesSectionProps) {
+export default function ServicesSection({ onBookService, onGetReferralLink }: ServicesSectionProps) {
   const services = [
     {
       title: "Quick Astro Call",
       price: "₹49",
+      referralPrice: "₹39",
       duration: "15-min call",
       description: "Ask 3 questions",
       charityNote: "Part of this goes towards feeding stray animals & people in need",
@@ -19,6 +22,7 @@ export default function ServicesSection({ onBookService }: ServicesSectionProps)
     {
       title: "Weekly Predictions",
       price: "₹199/month",
+      referralPrice: "₹159/month",
       duration: "Personal weekly horoscope",
       description: "On WhatsApp",
       charityNote: "Your money helps feed community animals",
@@ -28,6 +32,7 @@ export default function ServicesSection({ onBookService }: ServicesSectionProps)
     {
       title: "Just Talk Session",
       price: "₹29",
+      referralPrice: "₹23",
       duration: "15 mins",
       description: "Need to vent? Talk it out",
       charityNote: "Includes contribution to animal welfare",
@@ -48,7 +53,7 @@ export default function ServicesSection({ onBookService }: ServicesSectionProps)
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {services.map((service, index) => (
             <ServiceCard
               key={index}
@@ -56,6 +61,10 @@ export default function ServicesSection({ onBookService }: ServicesSectionProps)
               onBook={() => onBookService(service.serviceType)}
             />
           ))}
+        </div>
+
+        <div className="max-w-md mx-auto">
+          <ReferralSection onGetReferralLink={onGetReferralLink} />
         </div>
       </div>
     </div>

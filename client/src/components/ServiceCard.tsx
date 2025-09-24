@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 interface ServiceCardProps {
   title: string;
   price: string;
+  referralPrice: string;
   duration: string;
   description: string;
   charityNote: string;
@@ -16,6 +17,7 @@ interface ServiceCardProps {
 export default function ServiceCard({ 
   title, 
   price, 
+  referralPrice,
   duration, 
   description, 
   charityNote, 
@@ -41,19 +43,27 @@ export default function ServiceCard({
         >
           {title}
         </h3>
-        <div className="flex items-baseline gap-2">
-          <span 
-            className="text-2xl font-bold text-primary"
-            data-testid={`text-price-${title.toLowerCase().replace(/\s+/g, '-')}`}
-          >
-            {price}
-          </span>
-          <span 
-            className="text-sm text-muted-foreground"
-            data-testid={`text-duration-${title.toLowerCase().replace(/\s+/g, '-')}`}
-          >
-            {duration}
-          </span>
+        <div className="space-y-1">
+          <div className="flex items-baseline gap-2">
+            <span 
+              className="text-2xl font-bold text-primary"
+              data-testid={`text-price-${title.toLowerCase().replace(/\s+/g, '-')}`}
+            >
+              {price}
+            </span>
+            <span 
+              className="text-sm text-muted-foreground"
+              data-testid={`text-duration-${title.toLowerCase().replace(/\s+/g, '-')}`}
+            >
+              {duration}
+            </span>
+          </div>
+          <div className="flex items-center gap-1">
+            <span className="text-sm text-accent-foreground font-medium">
+              {referralPrice} with referral
+            </span>
+            <span className="text-xs text-primary">✨</span>
+          </div>
         </div>
       </div>
 

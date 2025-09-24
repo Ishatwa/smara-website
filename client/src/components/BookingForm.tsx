@@ -9,6 +9,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 interface BookingFormProps {
   serviceType: string;
   price: string;
+  referralPrice: string;
   onSubmit: (formData: BookingFormData) => void;
   onBack: () => void;
 }
@@ -22,10 +23,11 @@ export interface BookingFormData {
   question2: string;
   question3: string;
   whatsappNumber: string;
+  referralCode: string;
   agreesToTerms: boolean;
 }
 
-export default function BookingForm({ serviceType, price, onSubmit, onBack }: BookingFormProps) {
+export default function BookingForm({ serviceType, price, referralPrice, onSubmit, onBack }: BookingFormProps) {
   const [formData, setFormData] = useState<BookingFormData>({
     fullName: "",
     dateOfBirth: "",
@@ -35,8 +37,19 @@ export default function BookingForm({ serviceType, price, onSubmit, onBack }: Bo
     question2: "",
     question3: "",
     whatsappNumber: "",
+    referralCode: "",
     agreesToTerms: false
   });
+
+  const [isReferralApplied, setIsReferralApplied] = useState(false);
+
+  const handleReferralCodeChange = (code: string) => {
+    handleInputChange("referralCode", code);
+    // Simple referral validation - in real app, this would be server-side
+    setIsReferralApplied(code.length > 0);
+  };
+
+  const currentPrice = isReferralApplied ? referralPrice : price;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -71,15 +84,51 @@ export default function BookingForm({ serviceType, price, onSubmit, onBack }: Bo
             >
               Almost there! Share your deets
             </h1>
-            <p 
-              className="text-muted-foreground"
-              data-testid="text-service-info"
-            >
-              Booking: {serviceType} • {price}
-            </p>
+            <div className="space-y-1">
+              <p 
+                className="text-muted-foreground"
+                data-testid="text-service-info"
+              >
+                Booking: {serviceType}
+              </p>
+              <div className="flex items-center gap-2">
+                <span 
+                  className={`text-lg font-semibold ${isReferralApplied ? 'line-through text-muted-foreground' : 'text-foreground'}`}
+                  data-testid="text-original-price"
+                >
+                  {price}
+                </span>
+                {isReferralApplied && (
+                  <span 
+                    className="text-lg font-semibold text-primary"
+                    data-testid="text-discounted-price"
+                  >
+                    {referralPrice} 🎉
+                  </span>
+                )}
+              </div>
+            </div>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-6">
+            <div className="space-y-2">
+              <Label htmlFor="referralCode">
+                <span className="text-primary">Got a referral code? Apply here for 20% off!</span>
+              </Label>
+              <Input
+                id="referralCode"
+                placeholder="Enter referral code"
+                value={formData.referralCode}
+                onChange={(e) => handleReferralCodeChange(e.target.value)}
+                data-testid="input-referral-code"
+              />
+              {isReferralApplied && (
+                <p className="text-sm text-primary font-medium">
+                  🎉 Referral applied! You're saving {price === "₹49" ? "₹10" : price === "₹199/month" ? "₹40" : "₹6"}
+                </p>
+              )}
+            </div>
+
             <div className="space-y-2">
               <Label htmlFor="fullName">Full Name</Label>
               <Input
@@ -213,7 +262,7 @@ export default function BookingForm({ serviceType, price, onSubmit, onBack }: Bo
               className="w-full text-lg py-6 hover-elevate"
               data-testid="button-proceed-to-pay"
             >
-              Proceed to Pay {price}
+              Proceed to Pay {currentPrice}
             </Button>
           </form>
         </Card>
