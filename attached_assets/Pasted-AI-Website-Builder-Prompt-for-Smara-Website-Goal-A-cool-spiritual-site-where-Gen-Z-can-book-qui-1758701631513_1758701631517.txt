@@ -1,0 +1,118 @@
+AI Website Builder Prompt for "Smara"
+Website Goal: A cool, spiritual site where Gen Z can book quick, affordable Vedic astrology calls and weekly WhatsApp predictions. Part of the money goes to charity.
+
+Target Audience: Indian Gen Z (18-25) who speak fluent Hinglish. They want quick, authentic guidance without the formal vibe.
+
+Vibe: Insta-story meets spiritual guru - clean, modern, but with soulful touches.
+
+Brand Elements:
+
+Logo: Use the attached image (WhatsApp Image 2025-09-18 at 23.58.56_b3e20cfd.jpg) as the main logo
+
+Tagline: "The memory of the Stars within you..."
+
+Colors: Soft saffron (#FF9933), deep purple (#6D28D9), cream (#FFF7ED)
+
+Fonts: Poppins (clean and modern)
+
+Pages & Content
+1. Loading Screen:
+
+Show your logo image with a subtle fade-in effect
+
+Tagline below: "The memory of the Stars within you..."
+
+2. Homepage (Hero Section):
+
+text
+[Your Logo]
+"The memory of the Stars within you..."
+
+Headline: Got questions? The stars have answers.
+
+Subtext: Quick AF astro guidance + someone who actually listens. No judge zone.
+
+Button: [Explore Services]
+3. Services Page:
+Title: "Pick your vibe"
+
+Service Cards:
+
+Quick Astro Call (₹49)
+
+15-min call for your top questions
+
+"Part of this goes towards feeding stray animals & people in need"
+
+[Book Now]
+
+Weekly Predictions (₹199/month)
+
+Personal weekly horoscope on WhatsApp
+
+"Your money helps feed community animals"
+
+[Subscribe]
+
+Just Talk Session (₹29)
+
+Need to vent? Talk it out for 15 mins
+
+"Includes contribution to animal welfare"
+
+[Let's Talk]
+
+4. Booking Form:
+Title: "Almost there! Share your deets"
+
+Form Fields:
+
+Full Name: [___________]
+
+Date of Birth: [Date picker]
+
+Birth Time: [Time picker]
+(Optional but better accuracy)
+
+Birth Place: [___________]
+
+Your Main Question: [___________]
+(Text box instead of dropdown)
+
+WhatsApp Number: [8982355933]
+(Pre-filled with your number)
+
+Checkbox: ✓ I know this is for guidance, not medical advice
+
+[Proceed to Pay ₹49]
+
+5. Payment/Confirmation:
+
+Show payment options (UPI, cards, etc.)
+
+Success message: "Yay! Booking confirmed 💫 We'll WhatsApp you within 10 mins to schedule!"
+
+Reminder: "P.S. Part of your payment will help feed stray animals and people in need"
+
+Special Features to Include:
+Mobile-first design (most users will be on phone)
+
+WhatsApp integration ready (your number 8982355933)
+
+Simple, clean animations (fade-ins, button hovers)
+
+Charity mention near each pricing detail
+
+Text input fields instead of dropdowns for questions
+
+Tone: Casual, friendly, like talking to a cool older cousin. Use emojis sparingly (✨, 💫, 🙏).
+
+Example phrases:
+
+"Spill your questions here 👇"
+
+"We got you 💫"
+
+"Good vibes only"
+
+This should create a fresh, Gen Z-friendly site that's both spiritual and super approachable! The charity angle adds a great feel-good factor.
