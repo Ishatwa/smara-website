@@ -37,7 +37,7 @@ export default function ConfirmationScreen({ onHome }: ConfirmationScreenProps) 
             className="px-4 py-2"
             data-testid="badge-whatsapp-info"
           >
-            We'll WhatsApp you within 10 mins to schedule!
+            We'll WhatsApp you on YOUR NUMBER within 10 mins!
           </Badge>
 
           <div className="bg-accent/10 p-4 rounded-lg space-y-2">

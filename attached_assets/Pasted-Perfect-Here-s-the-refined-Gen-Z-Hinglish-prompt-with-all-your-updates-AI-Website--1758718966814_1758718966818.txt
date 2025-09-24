@@ -1,0 +1,96 @@
+Perfect! Here's the refined Gen Z Hinglish prompt with all your updates:
+
+---
+
+### **AI Website Builder Prompt for "Smara"**
+
+**Website Goal:** A cool, spiritual site where Gen Z can book quick, affordable Vedic astrology calls. Part of the money goes to charity.
+
+**Target Audience:** Indian Gen Z (18-25) who speak fluent Hinglish.
+
+**Vibe:** Modern spiritual, clean, friendly, trustworthy.
+
+**Brand Elements:**
+- **Logo:** Use the attached image as main logo
+- **Tagline:** "The memory of the Stars within you..."
+- **Colors:** Soft saffron (#FF9933), deep purple (#6D28D9), cream (#FFF7ED)
+- **Fonts:** Poppins
+
+---
+
+### **Pages & Content**
+
+**1. Loading Screen:**
+- Your logo image with fade-in
+- Tagline: "The memory of the Stars within you..."
+
+**2. Homepage:**
+```
+[Your Logo]
+"The memory of the Stars within you..."
+
+Headline: Got questions? The stars have answers.
+
+Subtext: Quick AF astro guidance + someone who actually listens. No judge zone.
+
+Button: [Explore Services]
+```
+
+**3. Services Page:**
+**Title:** "Pick your vibe"
+
+**Quick Astro Call** (₹49)
+- 15-min call | Ask 3 questions
+- *"Part of this goes towards feeding stray animals & people in need"*
+- [Book Now]
+
+**Weekly Predictions** (₹199/month)
+- Personal weekly horoscope on WhatsApp
+- *"Your money helps feed community animals"*
+- [Subscribe]
+
+**Just Talk Session** (₹29)
+- Need to vent? Talk it out for 15 mins
+- *"Includes contribution to animal welfare"*
+- [Let's Talk]
+
+**4. Booking Form:**
+**Title:** "Almost there! Share your deets"
+
+**Form Fields:**
+- Full Name: [___________]
+- Date of Birth: [Date picker]
+- Birth Time: [Time picker] 
+  **Birth Time Helper:** "Not sure of exact time? Use our **Time Rectification Tool** →"
+  *(Link to: https://astro-app.net/rectification.php?lang=en&appSize=0)*
+- Birth Place: [___________]
+
+**Your 3 Questions:**
+- Question 1: [___________]
+- Question 2: [___________] 
+- Question 3: [___________]
+
+- WhatsApp Number: [___________] 
+  *(Blank field - user enters their number)*
+
+**Checkbox:** ✓ I know this is for guidance, not medical advice
+
+[Proceed to Pay ₹49]
+
+**5. Payment/Confirmation:**
+- Payment options (UPI, cards, etc.)
+- Success: "Yay! Booking confirmed 💫 We'll WhatsApp you on YOUR NUMBER within 10 mins!"
+- Charity reminder included
+
+---
+
+### **Key Features:**
+- **3 question text fields** (not dropdown)
+- **Birth time rectification tool link** prominently displayed
+- **Blank WhatsApp number field** (users enter their own)
+- **Mobile-first design**
+- **Clean, simple layout**
+
+**Tone:** Friendly, casual, trustworthy. Example: "Not sure of your birth time? No worries, our tool can help! 😊"
+
+This should create exactly what you need! The 3-question format is clear, the rectification tool is accessible, and users enter their own contact details.

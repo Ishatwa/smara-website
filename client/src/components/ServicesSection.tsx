@@ -10,7 +10,7 @@ export default function ServicesSection({ onBookService }: ServicesSectionProps)
       title: "Quick Astro Call",
       price: "₹49",
       duration: "15-min call",
-      description: "For your top questions",
+      description: "Ask 3 questions",
       charityNote: "Part of this goes towards feeding stray animals & people in need",
       buttonText: "Book Now",
       isPopular: true,

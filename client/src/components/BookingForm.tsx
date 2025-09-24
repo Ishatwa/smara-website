@@ -18,7 +18,9 @@ export interface BookingFormData {
   dateOfBirth: string;
   birthTime: string;
   birthPlace: string;
-  mainQuestion: string;
+  question1: string;
+  question2: string;
+  question3: string;
   whatsappNumber: string;
   agreesToTerms: boolean;
 }
@@ -29,8 +31,10 @@ export default function BookingForm({ serviceType, price, onSubmit, onBack }: Bo
     dateOfBirth: "",
     birthTime: "",
     birthPlace: "",
-    mainQuestion: "",
-    whatsappNumber: "8982355933",
+    question1: "",
+    question2: "",
+    question3: "",
+    whatsappNumber: "",
     agreesToTerms: false
   });
 
@@ -111,6 +115,18 @@ export default function BookingForm({ serviceType, price, onSubmit, onBack }: Bo
                   onChange={(e) => handleInputChange("birthTime", e.target.value)}
                   data-testid="input-birth-time"
                 />
+                <p className="text-sm text-muted-foreground">
+                  Not sure of exact time? Use our{" "}
+                  <a 
+                    href="https://astro-app.net/rectification.php?lang=en&appSize=0" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-primary hover:underline font-medium"
+                    data-testid="link-time-rectification"
+                  >
+                    Time Rectification Tool →
+                  </a>
+                </p>
               </div>
             </div>
 
@@ -125,23 +141,54 @@ export default function BookingForm({ serviceType, price, onSubmit, onBack }: Bo
               />
             </div>
 
-            <div className="space-y-2">
-              <Label htmlFor="mainQuestion">Your Main Question</Label>
-              <Textarea
-                id="mainQuestion"
-                placeholder="Spill your questions here 👇"
-                value={formData.mainQuestion}
-                onChange={(e) => handleInputChange("mainQuestion", e.target.value)}
-                required
-                className="min-h-24"
-                data-testid="input-main-question"
-              />
+            <div className="space-y-4">
+              <Label className="text-base font-medium">Your 3 Questions</Label>
+              
+              <div className="space-y-2">
+                <Label htmlFor="question1">Question 1</Label>
+                <Textarea
+                  id="question1"
+                  placeholder="Spill your first question here 👇"
+                  value={formData.question1}
+                  onChange={(e) => handleInputChange("question1", e.target.value)}
+                  required
+                  className="min-h-20"
+                  data-testid="input-question-1"
+                />
+              </div>
+
+              <div className="space-y-2">
+                <Label htmlFor="question2">Question 2</Label>
+                <Textarea
+                  id="question2"
+                  placeholder="Your second question..."
+                  value={formData.question2}
+                  onChange={(e) => handleInputChange("question2", e.target.value)}
+                  required
+                  className="min-h-20"
+                  data-testid="input-question-2"
+                />
+              </div>
+
+              <div className="space-y-2">
+                <Label htmlFor="question3">Question 3</Label>
+                <Textarea
+                  id="question3"
+                  placeholder="And your third question..."
+                  value={formData.question3}
+                  onChange={(e) => handleInputChange("question3", e.target.value)}
+                  required
+                  className="min-h-20"
+                  data-testid="input-question-3"
+                />
+              </div>
             </div>
 
             <div className="space-y-2">
               <Label htmlFor="whatsappNumber">WhatsApp Number</Label>
               <Input
                 id="whatsappNumber"
+                placeholder="Enter your WhatsApp number"
                 value={formData.whatsappNumber}
                 onChange={(e) => handleInputChange("whatsappNumber", e.target.value)}
                 required
